@@ -15,7 +15,7 @@
 ```java
 public class Ayush implements Developer, ProblemSolver {
 
-    String education = "B.Sc. Computer Science @ KIIT, Bhubaneswar (2028)";
+    String education = "B.Tech. Computer Science @ KIIT, Bhubaneswar (2028)";
     String[] focus   = { "Full-Stack Development", "DSA", "Cloud" };
     String[] cp      = { "LeetCode", "Codeforces", "CodeChef" };
     int solved       = 300; // and counting
